@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RP Digital Service Centre - ई मित्र सेवाएँ</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{line-height:1.6;background:#f5f7fa;color:#333;scroll-behavior:smooth;}
+
+/* Header */
+header{position:fixed;width:100%;background:rgba(0,123,255,0.95);color:#fff;padding:15px 0;z-index:1000;transition:0.4s;}
+header.scrolled{background:#007bff;box-shadow:0 4px 15px rgba(0,0,0,0.3);}
+.container{width:90%;max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;}
+.logo{display:flex;align-items:center;gap:10px;}
+.logo img{height:40px;width:40px;border-radius:50%;object-fit:cover;}
+.logo span{font-size:1.3em;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav ul li a{color:#fff;text-decoration:none;font-weight:500;position:relative;transition:0.3s;}
+nav ul li a::after{content:'';position:absolute;width:0;height:2px;background:#ffd700;left:0;bottom:-3px;transition:0.3s;}
+nav ul li a:hover::after{width:100%;}
+
+/* Hero */
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('https://i.ibb.co/7kP6bYK/rajasthan-map.png') no-repeat center/cover;
+color:#fff;padding-top:60px;}
+.hero h1{font-size:3em;margin-bottom:15px;}
+.hero p{font-size:1.2em;max-width:700px;margin-bottom:25px;}
+.hero .btn{padding:12px 25px;background:linear-gradient(45deg,#007bff,#00d4ff);border:none;color:#fff;border-radius:30px;text-decoration:none;transition:0.3s;}
+.hero .btn:hover{transform:scale(1.1);box-shadow:0 8px 20px rgba(0,0,0,0.3);}
+
+/* Sections */
+section{padding:100px 0;}
+h2{text-align:center;margin-bottom:40px;font-size:2.5em;color:#007bff;}
+
+/* About */
+#about p{max-width:800px;margin:auto;text-align:center;font-size:1.1em;}
+#about .owner{text-align:center;margin-top:20px;}
+#about img{height:100px;width:100px;border-radius:50%;margin-top:10px;}
+
+/* Services */
+#services{background:#eef6ff;}
+.service-container{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.service-box{background:#fff;padding:25px;width:280px;border-radius:15px;text-align:center;box-shadow:0 6px 15px rgba(0,0,0,0.1);transition:0.3s;}
+.service-box:hover{transform:translateY(-10px);box-shadow:0 12px 25px rgba(0,0,0,0.2);}
+.service-box h3{color:#007bff;margin-bottom:10px;}
+.service-box p{margin-bottom:15px;}
+.service-box .btn{padding:8px 20px;background:#007bff;color:#fff;border-radius:20px;text-decoration:none;transition:0.3s;}
+.service-box .btn:hover{background:#0056b3;}
+
+/* Testimonials */
+#testimonials{background:#fff;}
+.testimonial-slider{max-width:700px;margin:auto;overflow:hidden;position:relative;}
+.testimonial-slide{display:flex;transition:transform 0.5s ease;}
+.testimonial{min-width:100%;padding:25px;text-align:center;font-style:italic;}
+
+/* Contact */
+#contact{background:#eef6ff;}
+form{max-width:600px;margin:auto;background:#fff;padding:25px;border-radius:15px;box-shadow:0 6px 15px rgba(0,0,0,0.1);}
+form input, form textarea{width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:8px;}
+form button{padding:12px 25px;background:#007bff;color:#fff;border:none;border-radius:8px;cursor:pointer;transition:0.3s;}
+form button:hover{background:#0056b3;}
+#status{text-align:center;margin-top:10px;font-weight:bold;}
+
+/* Footer */
+footer{background:#333;color:#fff;text-align:center;padding:20px 0;}
+
+/* Responsive */
+@media(max-width:768px){
+ nav ul{flex-direction:column;gap:10px;}
+  .service-container{flex-direction:column;align-items:center;}
+   .hero h1{font-size:2em;}
+   }
+   </style>
+   </head>
+   <body>
+
+   <header>
+    <div class="container">
+       <span>RP Digital Service Centre</span>
+                    </div>
+                       <nav>
+                            <ul>
+                                   <li><a href="#hero">Home</a></li>
+                                          <li><a href="#about">About</a></li>
+                                                 <li><a href="#services">Services</a></li>
+                                                        
+                                                               <li><a href="#contact">Contact</a></li>
+                                                                    </ul>
+                                                                       </nav>
+                                                                        </div>
+                                                                        </header>
+
+                                                                        <section class="hero" id="hero">
+                                                                         <h1>Welcome to RP Digital Service Centre</h1>
+                                                                          <p>ई-मित्र की सभी सुविधाएँ अब ऑनलाइन, आपके घर बैठे।</p>
+                                                                           <a href="#services" class="btn">Explore Services</a>
+                                                                           </section>
+
+                                                                           <section id="about">
+                                                                            <h2>About Us</h2>
+                                                                             <p>RP Digital Service Centre
+                                                                                <br>
+                                                                                राजस्थान में डिजिटल सेवाएँ उपलब्ध कराने वाला आपका विश्वसनीय केंद्र है।  
+                                                                              यहाँ आप बिजली बिल, जन आधार, पेंशन, टिकट बुकिंग और अन्य ई-मित्र सेवाओं का लाभ आसानी से उठा सकते हैं।</p>
+                                                                               
+                                                                      
+                                                                                  
+                                                                                     
+                                                                                        
+                                                                                     
+                                                                                         </section>
+
+                                                                                         <section id="services">
+                                                                                          <h2>ई-मित्र सेवाएँ</h2>
+                                                                                           <div class="service-container">
+                                                                                              <div class="service-box">
+                                                                                                   <h3>बिजली बिल भुगतान</h3>
+                                                                                                        <p>घर बैठे बिजली बिल का सुरक्षित भुगतान करें।</p>
+                                                                                                             <a href="https://www.bijlimitra.com/" target="_blank" class="btn">Pay Now</a>
+                                                                                                                </div>
+                                                                                                                   <div class="service-box">
+                                                                                                                        <h3>जन आधार / आधार अपडेट</h3>
+                                                                                                                             <p>जन आधार कार्ड और आधार से जुड़ी सेवाएँ।</p>
+                                                                                                                                  <a href="https://jansoochna.rajasthan.gov.in/" target="_blank" class="btn">Apply</a>
+                                                                                                                                     </div>
+                                                                                                                                        <div class="service-box">
+                                                                                                                                             <h3>जन्म / मृत्यु प्रमाण पत्र</h3>
+                                                                                                                                                  <p>जन्म और मृत्यु प्रमाण पत्र के लिए आवेदन।</p>
+                                                                                                                                                       <a href="https://pehchan.raj.nic.in/" target="_blank" class="btn">Get Certificate</a>
+                                                                                                                                                          </div>
+                                                                                                                                                             <div class="service-box">
+                                                                                                                                                                  <h3>पेंशन / स्कॉलरशिप</h3>
+                                                                                                                                                                       <p>पेंशन और छात्रवृत्ति की ऑनलाइन सेवाएँ।</p>
+                                                                                                                                                                            <a href="https://ssp.rajasthan.gov.in/" target="_blank" class="btn">Apply</a>
+                                                                                                                                                                               </div>
+                                                                                                                                                                                  <div class="service-box">
+                                                                                                                                                                                       <h3>रेलवे / बस टिकट</h3>
+                                                                                                                                                                                            <p>IRCTC और RSRTC टिकट बुकिंग।</p>
+                                                                                                                                                                                                 <a href="https://www.irctc.co.in/" target="_blank" class="btn">Book</a>
+                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                       <div class="service-box">
+                                                                                                                                                                                                            <h3>बैंकिंग / बीमा</h3>
+                                                                                                                                                                                                                 <p>बैंक खाते और बीमा सेवाएँ।</p>
+                                                                                                                                                                                                                      <a href="https://emitraapp.rajasthan.gov.in/" target="_blank" class="btn">Start</a>
+                                                                                                                                                                                                                         </div>
+                                                                                                                                                                                                                          </div>
+                                                                                                                                                                                                                          </section>
+
+                                                                                                                                                                                                                       
+                                                                                                                                                                                                                           
+                                                                                                                                                                                                                       
+                                                                                                                                                                                                                  
+                                                                                                                                                                                              
+                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                           
+                                                                                                                                                                                                                                                 
+                                                                                                                                                                                                                                                  
+                                                                                                                                                                                                                                                  </section>
+
+                                                                                                                                                                                                                                                  <section id="contact">
+                                                                                                                                                                                                                                                   <h2>Contact Us</h2>
+                                                                                                                                                                                                                                                    <form onsubmit="sendEnquiry(event)">
+                                                                                                                                                                                                                                                       <input type="text" id="name" placeholder="आपका नाम" required>
+                                                                                                                                                                                                                                                          <input type="email" id="email" placeholder="Email" required>
+                                                                                                                                                                                                                                                             <input type="text" id="phone" placeholder="मोबाइल नंबर" required>
+                                                                                                                                                                                                                                                                
+                                                                                                                                                                                                                                                                   <button type="submit">Submit</button>
+                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                       </form>
+                                                                                                                                                                                                                                                                       </section>
+
+                                                                                                                                                                                                                                                                       <footer>
+                                                                                                                                                                                                                                                                        <p>© 2025 RP Digital Service Centre | Designed & Owned by <b>Naresh Kumar Singhada</b></p>
+                                                                                                                                                                                                                                                                        </footer>
+
+                                                                                                                                                                                                                                                                        <script>
+                                                                                                                                                                                                                                                                        // Navbar Scroll
+                                                                                                                                                                                                                                                                        window.addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',window.scrollY>50);});
+
+                                                                                                                                                                                                                                                                        // Testimonials Slider
+                                                                                                                                                                                                                                                                        const slides=document.querySelector('.testimonial-slide');
+                                                                                                                                                                                                                                                                        let index=0;
+                                                                                                                                                                                                                                                                        setInterval(()=>{index++;if(index>=slides.children.length) index=0;
+                                                                                                                                                                                                                                                                        slides.style.transform=`translateX(-${index*100}%)`;},4000);
+
+                                                                                                                                                                                                                                                                        // Contact Form to Google Sheets
+                                                                                                                                                                                                                                                                        function sendEnquiry(e){
+                                                                                                                                                                                                                                                                          e.preventDefault();
+                                                                                                                                                                                                                                                                            fetch("https://script.google.com/macros/s/AKfycbxk_hZrynxkjdScNxzIfkTcYtP32UhIuQrCpjIb52fnEoI_kV8OQ_6KRRu2PxfuKKS67g/exec", {
+                                                                                                                                                                                                                                                                                method:"POST",
+                                                                                                                                                                                                                                                                                    body:JSON.stringify({
+                                                                                                                                                                                                                                                                                          name:document.getElementById("name").value,
+                                                                                                                                                                                                                                                                                                email:document.getElementById("email").value,
+                                                                                                                                                                                                                                                                                                      phone:document.getElementById("phone").value,
+                                                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                                                                             }),
+                                                                                                                                                                                                                                                                                                                    headers:{"Content-Type":"application/json"}
+                                                                                                                                                                                                                                                                                                                      }).hten(res=>res.json())
+                                                                                                                                                                                                                                                                                                                          .then(data=>{
+                                                                                                                                                                                                                                                                                                                                document.getElementById("status").innerText="Submitted 
+                                                                                                                                                                                                                                                                                                                                      e.target.reset();
+                                                                                                                                                                                                                                                                                                                                          })
+                                                                                                                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                
+                                                                                                                                                                                                                                                                                                                                                
+                                                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                                        </script>
+
+                                                                                                                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                                                                                                                        </html>
